@@ -1,4 +1,4 @@
-const CACHE = "quiz-traumatisme-fffa8aa9fc";
+const CACHE = "quiz-chap07-traumatisme-c34da16ddc";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
